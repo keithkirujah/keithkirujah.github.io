@@ -59,3 +59,12 @@
 @media(prefers-reduced-motion:reduce){
  .project-visual,.project-visual .project-photo{transition:none!important}
 }
+
+
+/* WhatsApp contact — persistent, accessible contact shortcut */
+.whatsapp-float{position:fixed;right:26px;bottom:26px;z-index:30;display:inline-flex;align-items:center;gap:10px;padding:14px 19px;border-radius:999px;background:#168b55;color:#fff;font:700 13px var(--display);letter-spacing:.02em;box-shadow:0 12px 32px rgba(13,105,64,.3);transition:transform .22s,box-shadow .22s}
+.whatsapp-float:hover{transform:translateY(-4px);box-shadow:0 17px 38px rgba(13,105,64,.38)}
+.whatsapp-mark{display:grid;place-items:center;width:23px;height:23px;border:2px solid currentColor;border-radius:50%;font-size:14px;line-height:1}
+.whatsapp-contact{background:#117b4b!important;color:#fff!important}
+.whatsapp-contact:hover{box-shadow:0 17px 35px rgba(17,123,75,.35)!important}
+@media(max-width:720px){.whatsapp-float{right:16px;bottom:16px;padding:12px 15px;font-size:12px}.whatsapp-mark{width:21px;height:21px}}
