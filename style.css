@@ -7,3 +7,55 @@
 .project-visual .visual-tag,.project-visual .project-open{z-index:2}
 .project-visual .visual-tag{font-size:10px;color:#fff;text-shadow:0 1px 5px #000;letter-spacing:.12em}
 @media(max-width:720px){.project-visual{height:300px}.project-visual .project-photo{object-position:center}}
+
+
+/* PROJECT SHOWCASE REVAMP — preserve original site imagery without cropping */
+.project-grid{align-items:start;gap:76px 42px}
+.project-visual{
+  height:auto!important;aspect-ratio:16/10;min-height:0;
+  overflow:hidden;border:1px solid var(--line);
+  border-radius:20px;background:var(--panel,#eef0f3)!important;
+  box-shadow:0 22px 55px rgba(12,24,42,.13);
+  isolation:isolate;transform:translateZ(0);
+}
+.project-visual::before{
+  content:"";position:absolute;z-index:3;left:0;right:0;top:0;height:34px;
+  background:linear-gradient(180deg,#f9fafb,#e7eaf0);
+  border-bottom:1px solid rgba(15,23,42,.12);
+  pointer-events:none;
+}
+.project-visual::after{content:none!important}
+.project-visual::before{
+  background:
+    radial-gradient(circle at 17px 17px,#ff6b65 0 4px,transparent 4.5px),
+    radial-gradient(circle at 32px 17px,#f4bf4f 0 4px,transparent 4.5px),
+    radial-gradient(circle at 47px 17px,#43c477 0 4px,transparent 4.5px),
+    linear-gradient(#f8f9fb,#e9edf2);
+}
+.project-visual .project-photo{
+  position:absolute;left:0;top:34px;width:100%;height:calc(100% - 34px);
+  object-fit:contain!important;object-position:center!important;
+  padding:0;background:#fff;z-index:0;
+  transition:transform .65s cubic-bezier(.2,.7,.2,1),filter .45s;
+}
+.project-visual:hover .project-photo{transform:scale(1.018)!important;filter:saturate(1.05)}
+.project-visual .visual-tag{
+  z-index:4;left:14px;bottom:13px;padding:7px 10px;
+  border-radius:6px;background:rgba(8,17,31,.78);
+  color:#fff;font-size:10px;letter-spacing:.11em;
+}
+.project-visual .project-open{z-index:4;right:14px;bottom:12px;width:40px;height:40px}
+.project-details{padding-top:24px}
+.project-details h3{font-size:clamp(28px,2.5vw,36px)}
+.project-details p{font-size:16px;line-height:1.8;min-height:0}
+.featured .erp-shot{height:auto;aspect-ratio:16/10;background:#eef1f5}
+.featured .erp-shot img{object-fit:contain!important;background:#eef1f5}
+@media(max-width:720px){
+ .project-grid{gap:48px}
+ .project-visual{aspect-ratio:16/11}
+ .project-details{padding-top:18px}
+ .project-details p{font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){
+ .project-visual,.project-visual .project-photo{transition:none!important}
+}
