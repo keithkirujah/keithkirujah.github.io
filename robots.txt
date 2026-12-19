@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://keithkirujah.github.io/sitemap.xml
