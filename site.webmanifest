@@ -1,0 +1,18 @@
+{
+  "name": "Keith Kiruja — Developer Portfolio",
+  "short_name": "Keith Kiruja",
+  "description": "Official portfolio of Keith Kiruja, software developer and digital builder in Kenya.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f6f5f0",
+  "theme_color": "#1b2c48",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
