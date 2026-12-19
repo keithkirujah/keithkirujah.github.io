@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Keith Kiruja monogram</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2c48"/>
+      <stop offset="1" stop-color="#0b1423"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4f8cff"/>
+      <stop offset="1" stop-color="#2361e8"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="17" fill="url(#bg)"/>
+  <path d="M17 13v38" fill="none" stroke="#f7f5ef" stroke-width="7" stroke-linecap="round"/>
+  <path d="M21 33 43 13" fill="none" stroke="url(#blue)" stroke-width="8" stroke-linecap="round"/>
+  <path d="m25 32 21 20" fill="none" stroke="#f7f5ef" stroke-width="8" stroke-linecap="round"/>
+  <path d="m44 10 5 5" fill="none" stroke="#ff8b50" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="49" cy="48" r="4" fill="#c8ed63"/>
+</svg>
