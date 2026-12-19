@@ -1,0 +1,11 @@
+/* TEAM */
+  Name: Keith Kiruja
+  Role: Software Developer & Digital Builder
+  Location: Kenya
+  Website: https://keithkirujah.github.io/
+  GitHub: https://github.com/keithkirujah
+
+/* SITE */
+  Standards: HTML5, CSS3, JavaScript
+  Hosting: GitHub Pages
+  Language: English
